@@ -1,7 +1,7 @@
 /*
 PowerProps Library Source File
 
-Copyright © 2009-2021, Keelan Stuart. All rights reserved.
+Copyright Â© 2009-2026, Keelan Stuart. All rights reserved.
 
 PowerProps is a generic property library which one can use to maintain
 easily discoverable data in a number of types, as well as convert that
@@ -1141,14 +1141,9 @@ public:
 				break;
 
 			case PT_ENUM:
-				if (pprop->GetEnumProvider())
-				{
-					SetEnumProvider(pprop->GetEnumProvider());
-				}
-				else
-				{
+				if (!pprop->GetEnumProvider())
 					SetEnumStrings(pprop->GetEnumStrings());
-				}
+
 				SetEnumVal((size_t)(pprop->AsInt()));
 				break;
 		}
