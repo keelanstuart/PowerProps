@@ -1,0 +1,21 @@
+{
+  "name": "PowerProps",
+  "tagline": "Now everything has properties.",
+  "glyph": "~",
+  "glyphFontFamily": "Webdings",
+  "glyphFontSize": 48,
+  "glyphWeight": "380",
+  "glyphColor": "foreground",
+  "glyphAsPath": true,
+  "screenshots": ["Screenie.png"],
+  "background": "#707020",
+  "foreground": "#E6EDF3",
+  "accent": "#B0B050",
+  "accent2": "#484820",
+  "holdSeconds": 4,
+  "transitionSeconds": 0.8,
+  "fit": "cover",
+  "animation": "slide",
+  "borderWidth": 6,
+  "output": "PowerProps.RepoCard.svg"
+}
